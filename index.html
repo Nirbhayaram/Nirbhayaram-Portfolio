@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nirbhayaram P M | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Falling Particle Live Canvas -->
+    <canvas id="live-theme-particles"></canvas>
+
+    <!-- Global Glowing Decorative Blobs -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo">Niru</div>
+        <nav class="nav-links">
+            <a href="#about">Summary</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="controls">
+            <!-- Dark / Light Mode Toggle Button -->
+            <button id="theme-toggle" class="theme-btn" title="Toggle Light/Dark Mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <!-- Resume Glow Download Button -->
+            <a href="resume.png" class="btn btn-resume-glow" download><i class="fa-solid fa-file-arrow-down"></i> Download Resume</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Professional Summary Section -->
+        <section id="about" class="hero-section reveal">
+            <div class="hero-badge">Data Analyst & Power BI</div>
+            <h1 class="glitch-text">NIRBHAYARAM P M</h1>
+            <div class="summary-box">
+                <h3>Executive Summary</h3>
+                <p>
+                    Electronics and Communication Engineering student with strong expertise in IoT, embedded systems, Data Analytics using Power BI & SQL, and AI-based automation. Experienced in developing real-time smart systems using ESP32 and sensors. Passionate about solving real-world problems through innovative hardware-software integration.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section reveal">
+            <h2 class="section-title">Core Competencies</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-solid fa-microchip skill-icon"></i>
+                    <h3>Hardware & IoT</h3>
+                    <p>IoT Development, ESP32, MSP430, Sensor Integration, Automation, IoT protocols.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-code skill-icon"></i>
+                    <h3>Development</h3>
+                    <p>C programming, Code Composer Studio, Proteus, Tinkercad, AI systems.</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fa-solid fa-chart-pie skill-icon"></i>
+                    <h3>Data Analytics</h3>
+                    <p>Data Analytics using Power BI & SQL, Real-time simulation, relational databases.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-car-burst project-icon"></i>
+                        <span class="project-tag">AI + IoT</span>
+                    </div>
+                    <h3>Smart Speed Control System</h3>
+                    <p>Low Cost AI-Based Smart Speed Control System for Road Safety. Designed an intelligent traffic safety system using computer vision to monitor vehicle speed and automatically trigger alerts/control mechanisms to prevent accidents using ESP32 & ESP32-CAM.</p>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-bolt project-icon"></i>
+                        <span class="project-tag">Energy</span>
+                    </div>
+                    <h3>Energy Management System</h3>
+                    <p>Developed a system to monitor and optimize energy consumption using sensors and microcontroller-based automation.</p>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-droplet project-icon"></i>
+                        <span class="project-tag">Automation</span>
+                    </div>
+                    <h3>Automatic Water Distribution</h3>
+                    <p>Built a smart water management system that distributes water efficiently using sensor-based control.</p>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <i class="fa-solid fa-chart-line project-icon"></i>
+                        <span class="project-tag">Analytics</span>
+                    </div>
+                    <h3>Hospital Performance Analytics</h3>
+                    <p>Created a data-driven dashboard using SQL & Power BI to analyze hospital performance metrics like patient admissions, doctor efficiency, and billing summaries.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Box -->
+        <section id="contact" class="contact-section reveal">
+            <div class="contact-card">
+                <h2>Direct Secure Message</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Email Address</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" required rows="4" placeholder=" "></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="btn submit-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enhanced Footers containing all Verified Personal Contact Details -->
+    <footer class="footer">
+        <div class="footer-contact-grid">
+            <div class="footer-item"><i class="fa-solid fa-envelope"></i> <a href="mailto:nirbhayarampm@gmail.com">nirbhayarampm@gmail.com</a></div>
+            <div class="footer-item"><i class="fa-solid fa-phone"></i> <a href="tel:8667559787">8667559787</a></div>
+            <div class="footer-item"><i class="fa-solid fa-location-dot"></i> Salem, Tamil Nadu</div>
+            <div class="footer-item"><i class="fa-brands fa-linkedin"></i> <a href="https://www.linkedin.com/in/nirbhayaram-pm-344340305" target="_blank">LinkedIn Profile</a></div>
+            <div class="footer-item"><i class="fa-brands fa-github"></i> <a href="https://github.com/Nirbhayaram" target="_blank">GitHub Repository</a></div>
+        </div>
+        <hr class="footer-divider">
+        <p class="copyright">&copy; 2026 Nirbhayaram P M. Engineered with Elite Cyber Aesthetics.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
